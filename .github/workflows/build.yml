@@ -17,6 +17,7 @@ jobs:
   build:
     name: Build, Generate ISO and Push Image
     runs-on: ubuntu-24.04
+    timeout-minutes: 120  # Job级别的时间限制
     permissions:
       contents: write
       packages: write
